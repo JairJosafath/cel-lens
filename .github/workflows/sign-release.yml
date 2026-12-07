@@ -29,7 +29,7 @@ jobs:
       contents: write # uploads the signatures to the release
       id-token: write # the identity Sigstore signs with
     steps:
-      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
       # The tag reaches the script through env, never as an expression in its
       # text, and gh gets it after --: there a tag that looks like a flag, such
       # as --archive=zip, is still the tag, and no release has it. For an empty
